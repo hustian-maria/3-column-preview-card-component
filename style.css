@@ -1,0 +1,104 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --Brightorange: hsl(31, 77%, 52%);
+    --Darkcyan: hsl(184, 100%, 22%);
+    --Verydarkcyan: hsl(179, 100%, 13%);
+    --Transparentwhite: hsla(0, 0%, 100%, 0.75);
+    --Verylightgray: hsl(0, 0%, 95%);
+    --basefont:15px;
+    --fontsize:var(--fontsize);
+    --fontregular:400;
+    --fontbold:700;
+}
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+@font-face {
+    font-family: 'lexend deca';
+    src: url(../fonts/LexendDeca-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'big shoulders display';
+    src: url(../fonts/BigShoulders-VariableFont_opsz\,wght.ttf);
+}
+section {
+    display: flex;
+    padding: 0;
+    border-radius: px;
+    margin: 40px;
+    width: 650px;
+}
+.div1 {
+    padding: 26px;
+    border-radius: 10px 0px 0px 10px;
+    background-color: var(--Brightorange);
+}
+.div2 {
+    padding: 26px;
+    background-color: var(--Darkcyan);
+}
+.div3 {
+    border-radius: 0px 10px 10px 0px;;
+    padding: 26px;
+    background-color: var(--Verydarkcyan);
+}
+h2 {
+    color: var(--Verylightgray);
+    font-family: 'big shoulders display';
+    font-weight: var(--fontbold);
+    margin-bottom:9px ;
+    margin-top: 9px;
+}
+p {
+    font-family: 'lexend deca';
+    color: var(--Transparentwhite);
+    font-weight: var(--fontregular);
+    font-size: 10px;
+    line-height: 20px;
+}
+.div1 button {
+    color: var(--Brightorange);
+    padding: 8px 25px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 18px;
+    font-size: 10px;
+}
+.div2 button {
+    color: var(--Darkcyan);
+    padding: 8px 25px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 18px;
+    font-size: 10px;
+}
+.div3 button {
+    color: var(--Verydarkcyan);
+    padding: 8px 25px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 18px;
+    font-size: 10px;
+}
+img {
+    width: 60px;
+    margin: 10px;
+}
+@media  (max-width:500px) {
+    section{
+        display: flex;
+        flex-direction: column;
+    }
+    .div1 {
+        border-radius: 10px 10px 0px 0px;
+    }
+    .div3{
+        border-radius: 0px 0px 10px 10px;
+    }
+}
